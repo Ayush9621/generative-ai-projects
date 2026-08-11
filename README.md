@@ -1,40 +1,19 @@
 # AI Content & Technical Storytelling Portfolio
 
-## About Me
+# Ayush Singh — AI & Technical Content Portfolio
 
-I am an Azure Cloud Engineer working on cloud migration,
+Azure Cloud Engineer | Generative AI | Technical Storytelling
+
+I am an Azure Cloud Engineer working in cloud migration,
 infrastructure and cloud operations.
 
-Alongside my cloud engineering career, I explore Generative AI
-and AI-assisted content creation through independent projects.
-
-## ☁️ Cloud Engineering
-
-- Microsoft Azure
-- Azure Migration
-- Azure Migrate
-- Azure Site Recovery
-- Terraform
-- VMware
-- Azure Networking
-- Infrastructure as Code
-- Azure DevOps
-- Linux Administration
-
-## 🤖 Generative AI & Content Creation
-
-- Generative AI
-- Prompt Engineering
-- AI-assisted Visual Creation
-- Technical Storytelling
-- Video Production
-- Visual Communication
-- Thumbnail Design
-- Short-form Content
+Alongside my professional work, I explore Generative AI and
+AI-assisted content creation through independent technical,
+historical and creative projects.
 
 ---
 
-# 🚀 Projects
+## 🚀 Featured Projects
 
 ## 1. AI-Assisted SD-WAN Technical Explainer
 
