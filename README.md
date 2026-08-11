@@ -31,7 +31,7 @@ and networking concepts.
 
 ### Video
 
-[▶️ Watch the SD-WAN Explainer](PASTE_YOUR_VIDEO_LINK_HERE)
+[▶️ Watch the SD-WAN Explainer](https://drive.google.com/file/d/1lG2T_wqaNcRN8vrrsIrAQlCJxQimjzoJ/view?usp=drive_link)
 
 ---
 
